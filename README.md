@@ -102,4 +102,4 @@ Je poursuis actuellement mes études en Master et je continue à développer mes
 ## 📫 Me contacter
 
 📍 Brest, France  
-💼 LinkedIn : bientôt disponible
+💼 LinkedIn : https://www.linkedin.com/in/ghassan-james-mze-b08922275/
